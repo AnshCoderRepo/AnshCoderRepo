@@ -2,7 +2,7 @@
 
 # 👋 Hey, I'm Ansh Adarsh
 
-### Full Stack Developer • AI/ML Enthusiast • Competitive Coder • Content Creator
+### Full Stack Developer • AI/ML Enthusiast • Competitive Coder 
 
 <p>
   <a href="https://github.com/AnshCoderRepo">
